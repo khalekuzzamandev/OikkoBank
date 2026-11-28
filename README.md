@@ -1,7 +1,7 @@
 # 🏦 OikkoBank – Advanced Digital Banking Management System
 
 <p align="center">
-  <img src="/images/" alt="OikkoBank Dashboard Overview" width="100%" />
+  <img src="/images//Capture.PNG" alt="OikkoBank Dashboard Overview" width="100%" />
 </p>
 
 <p align="center">
