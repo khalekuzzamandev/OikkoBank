@@ -21,11 +21,12 @@
 
 ## 🌐 Live Demo
 
-- **Live Website:** [Add Your Live Website URL](https://your-live-url.vercel.app)
+- **Live Website:** [OikkoBank](https://oikko-bank-frontend.vercel.app/)
 - **Frontend Repository:** [OikkoBank Frontend](https://github.com/khalekuzzamandev/OikkoBank-Frontend)
-- **Backend Repository:** [Add Your Backend Repository URL](https://github.com/)
+- **Backend Repository:** [OikkoBank Backend](https://github.com/khalekuzzamandev/OikkoBank-Backend)
 
 ---
+
 
 ## 📌 Project Overview
 
